@@ -2,7 +2,7 @@
 Oh yes, Microsoft has published its own driver for the Linux platform. While it is only targeted at Red Hat, it can be installed on Debian relatively easily. It supports a few advanced features (MARS for example) that FreeTDS doesn't, but it is closed source and it will only run on x86 (64-bit) platforms.
 
 This page will guide you through setting up the Microsoft ODBC Driver on a Linux machine. This guide assumes a Debian-based distribution. The process may be significantly easier on Fedora.
-Make sure you have properly [installed unixODBC](InstallingUnixODBC.md) before following this guide.
+Make sure you have properly [installed unixODBC](InstallingUnixODBC) before following this guide.
 
 # Downloading the driver #
 Download the latest Microsoft SQL Driver for Red Hat 6.
@@ -61,7 +61,7 @@ $ ldd lib64/libmsodbcsql-11.0.so.2270.0 | grep not
 libcrypto.so.10 => not found<br>
 libssl.so.10 => not found<br>
 </pre>
-_Note: If you see `libodbcinst.so.1 => not found` in this list, you have not changed the LIB\_VERSION yet, see the process for [installing unixODBC](InstallingUnixODBC.md)._
+_Note: If you see `libodbcinst.so.1 => not found` in this list, you have not changed the LIB\_VERSION yet, see the process for [installing unixODBC](InstallingUnixODBC)._
 
 To solve these errors, run:
 ```

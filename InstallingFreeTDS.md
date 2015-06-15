@@ -1,6 +1,6 @@
 # Introduction #
 This page will help you set up FreeTDS (an open-source driver for accessing Microsoft SQL Server and Sybase database servers).
-Make sure you have properly [installed unixODBC](InstallingUnixODBC.md) before following this guide.
+Make sure you have properly [installed unixODBC](InstallingUnixODBC) before following this guide.
 
 # TDS Versions #
 The TDS protocol (the protocol Microsoft SQL Server and Sybase use) knows a lot of different versions. FreeTDS needs to know which version to use when connecting to a database. The following table details the different TDS versions:
@@ -106,4 +106,4 @@ If you see something similar to:
 [unixODBC][FreeTDS][SQL Server]Unexpected EOF from the server<br>
 [unixODBC][FreeTDS][SQL Server]Adaptive Server connection failed<br>
 </pre>
-when running tests then freetds fails to detect the version of the TDS-protocol your server is using. This can be fixed in two ways. See the section on default TDS version [above](InstallingFreeTDS#Specify_protocol_version_in_connection_string.md).
+when running tests then freetds fails to detect the version of the TDS-protocol your server is using. This can be fixed in two ways. See the section on default TDS version [above](InstallingFreeTDS#Specify_protocol_version_in_connection_string).

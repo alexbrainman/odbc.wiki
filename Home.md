@@ -2,5 +2,5 @@ odbc driver written in go. Implements database driver interface as used by stand
 
 To get started using odbc, have a look at the following pages:
   * [Getting started on Linux](GettingStartedOnLinux)
-  * [Getting started on OS X](GettingStartedOnOSX.md)
-  * [Getting started on Windows](GettingStartedOnWindows.md)
+  * [Getting started on OS X](GettingStartedOnOSX)
+  * [Getting started on Windows](GettingStartedOnWindows)

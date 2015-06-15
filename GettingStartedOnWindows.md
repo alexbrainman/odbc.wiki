@@ -10,4 +10,4 @@ You only need the `hg` command, not TortoiseHg if you don't want it._
 
 You are now able to connect to a Microsoft SQL database from a Go program running on Windows.
 
-If all went well, you should consider running the supplied [unit tests](RunningTests.md) to make sure your environment is working.
+If all went well, you should consider running the supplied [unit tests](RunningTests) to make sure your environment is working.
