@@ -1,4 +1,4 @@
-  * [Getting started on Linux](./wiki/GettingStartedOnLinux.md)
+  * [Getting started on Linux](GettingStartedOnLinux.md)
     * [Installing unixODBC 2.3.1](InstallingUnixODBC.md)
     * [SQL Drivers](LinuxSQLDrivers.md)
       * [FreeTDS](InstallingFreeTDS.md)
