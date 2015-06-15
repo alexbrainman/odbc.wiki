@@ -11,10 +11,10 @@ You are going to need your own MS-SQL database running somewhere. The tests drop
 
 First make sure you have succesfully retrieved and built odbc:
 ```
-go get code.google.com/p/odbc
+go get github.com/alexbrainman/odbc
 ```
 
-Then, navigate to the following path: `$GOPATH/src/code.google.com/p/odbc/` (`%GOPATH%\src\code.google.com\p\odbc\` on Windows)
+Then, navigate to the following path: `$GOPATH/src/github.com/alexbrainman/odbc/` (`%GOPATH%\src\github.com\alexbrainman\odbc\` on Windows)
 
 Now, run from the command line (Substitute capital words with your own details):
 ```
@@ -39,7 +39,7 @@ If all went well, you should see something like:
 === RUN TestMSSQLDeleteNonExistent
 --- PASS: TestMSSQLDeleteNonExistent (0.77 seconds)
 PASS
-ok      code.google.com/p/odbc  16.071s
+ok      github.com/alexbrainman/odbc  16.071s
 ```
 
 You are now able to connect to a Microsoft SQL database from a Go program.

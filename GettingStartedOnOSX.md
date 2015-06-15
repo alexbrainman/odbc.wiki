@@ -2,7 +2,7 @@
 
 So you want to use odbc from your Go project? Perhaps you prefer Microsoft's SQL server over alternatives or you need to connect to a third party database? Look no further!
 
-Installing odbc itself is as easy as running `go get code.google.com/p/odbc` but there are some prerequisites you need to have on your OS X system to get started. This page will help you get started.
+Installing odbc itself is as easy as running `go get github.com/alexbrainman/odbc` but there are some prerequisites you need to have on your OS X system to get started. This page will help you get started.
 
 After following this guide, you should be able to connect to a Microsoft SQL Server from your Go code running on a OS X machine.
 
