@@ -4,6 +4,7 @@ Make sure you have properly [installed unixODBC](InstallingUnixODBC) before foll
 
 # TDS Versions #
 The TDS protocol (the protocol Microsoft SQL Server and Sybase use) knows a lot of different versions. FreeTDS needs to know which version to use when connecting to a database. The following table details the different TDS versions:
+
 | Microsoft SQL Server 2008 | 7.2 |
 |:--------------------------|:----|
 | Microsoft SQL Server 2005 | 7.2 |
