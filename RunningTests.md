@@ -45,7 +45,9 @@ ok      github.com/alexbrainman/odbc  16.071s
 You are now able to connect to a Microsoft SQL database from a Go program.
 
 # Notes #
-If you run the Microsoft library **on linux** instead of FreeTDS add the flag `-msdriver="ODBC Driver 11 for SQL Server`".
+If you run the Microsoft SQL Server ODBC library **on linux** instead of FreeTDS, add the `-msdriver` driver flag setting its value to the driver version. Depending on the version of the Microsoft driver you have installed, use one of:
+* `-msdriver="ODBC Driver 11 for SQL Server`"
+* `-msdriver="ODBC Driver 13 for SQL Server`"
 
 If you need to connect to a different port with FreeTDS add the flag `-msport=YOURPORT` where YOURPORT is the port-number you want to connect to.
 
