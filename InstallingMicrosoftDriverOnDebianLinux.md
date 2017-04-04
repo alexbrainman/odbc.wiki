@@ -1,5 +1,14 @@
 # Introduction #
-Oh yes, Microsoft has published its own driver for the Linux platform. While it is only targeted at Red Hat, it can be installed on Debian relatively easily. It supports a few advanced features (MARS for example) that FreeTDS doesn't, but it is closed source and it will only run on x86 (64-bit) platforms.
+Oh yes, Microsoft has published its own driver for the Linux platform. 
+
+Installation of the release accompanying SQL Server 2016 (versions 13 and 13.1) is officially supported on RHEL 6, RHEL 7, Ubuntu 15.10, Ubuntu 16.04, and SUSE 12.
+
+Installation of earlier releases was only supported on Red Hat.
+
+Official installation notes for can be found [on MSDN](https://docs.microsoft.com/en-us/sql/connect/odbc/linux/installing-the-microsoft-odbc-driver-for-sql-server-on-linux).
+
+# Installing the Microsoft ODBC Driver 11 for SQL Server on Linux on Debian #
+While the MS driver is only targeted at Red Hat, it can be installed on Debian relatively easily. It supports a few advanced features (MARS for example) that FreeTDS doesn't, but it is closed source and it will only run on x86 (64-bit) platforms.
 
 This page will guide you through setting up the Microsoft ODBC Driver on a Linux machine. This guide assumes a Debian-based distribution. The process may be significantly easier on Fedora.
 Make sure you have properly [installed unixODBC](InstallingUnixODBC) before following this guide.
