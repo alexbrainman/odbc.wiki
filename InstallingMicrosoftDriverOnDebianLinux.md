@@ -7,13 +7,13 @@ Installation of earlier releases was only supported on Red Hat.
 
 Official installation notes for can be found [on MSDN](https://docs.microsoft.com/en-us/sql/connect/odbc/linux/installing-the-microsoft-odbc-driver-for-sql-server-on-linux).
 
-# Installing the Microsoft ODBC Driver 11 for SQL Server on Linux on Debian #
-While the MS driver is only targeted at Red Hat, it can be installed on Debian relatively easily. It supports a few advanced features (MARS for example) that FreeTDS doesn't, but it is closed source and it will only run on x86 (64-bit) platforms.
+## Installing the Microsoft ODBC Driver 11 for SQL Server on Linux on Debian
+While version 11 of the MS driver is only targeted at Red Hat, it can be installed on Debian relatively easily. It supports a few advanced features (MARS for example) that FreeTDS doesn't, but it is closed source and it will only run on x86 (64-bit) platforms.
 
 This page will guide you through setting up the Microsoft ODBC Driver on a Linux machine. This guide assumes a Debian-based distribution. The process may be significantly easier on Fedora.
 Make sure you have properly [installed unixODBC](InstallingUnixODBC) before following this guide.
 
-# Downloading the driver #
+## Downloading the driver
 Download the latest Microsoft SQL Driver for Red Hat 6.
 ```
 $ wget http://download.microsoft.com/download/B/C/D/BCDD264C-7517-4B7D-8159-C99FC5535680/RedHat6/msodbcsql-11.0.2270.0.tar.gz
@@ -26,7 +26,7 @@ $ tar xf msodbc*
 $ cd msodbc*
 ```
 
-# Resolving library dependencies #
+## Resolving library dependencies
 This is the difficult part. The Microsoft driver expects a RedHat system, and thus expects certain libraries to be at certain locations. Because we are trying to run this on a Debian system, we need to make some symbolic links so the Microsoft driver can find the necessary files. For more information on symbolic links, see [this Wikipedia article](http://en.wikipedia.org/wiki/Symbolic_link).
 
 To find out which drivers are still missing, enter the following command:
@@ -109,7 +109,7 @@ libkeyutils.so.1 => /lib/x86_64-linux-gnu/libkeyutils.so.1 (0x00007f00e3bb6000)<
 libresolv.so.2 => /lib/x86_64-linux-gnu/libresolv.so.2 (0x00007f00e39a0000)<br>
 </pre>
 
-# Installing the driver #
+## Installing the driver
 If all looks okay, start the installation process:
 ```
 $ sudo bash ./install.sh install --force
@@ -162,5 +162,5 @@ Target directory is /usr/local/etc<br>
 
 If you see this, you have successfully installed the Microsoft driver.
 
-# Acknowledgements #
+## Acknowledgements
 A lot of commands were taken from http://blog.afoolishmanifesto.com/archives/1855 and only slightly changed to work with the latest version of the driver released by Microsoft.
