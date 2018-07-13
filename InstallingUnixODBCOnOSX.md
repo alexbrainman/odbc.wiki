@@ -9,6 +9,24 @@ If you want to use odbc with unixODBC make sure you are running unixODBC 2.3.1!
 
 _as of the time of this writing, Oct-13, MacPorts is using 2.3.1_
 
+## Installing unixODBC & FreeTDS using `homebrew` ##
+
+[Homebrew](https://brew.sh) is a modern package manager for macOS
+
+* Install it, if needed:
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+* Install dependencies with homebrew:
+
+```bash
+brew install unixodbc freetds --with-unixodbc
+```
+
+*TODO: Confirm if this line installs everything required*
+
 ## Installing unixODBC & FreeTDS using MacPorts ##
 
 A few prerequisites will need to be satisfied before we can perform the install.
