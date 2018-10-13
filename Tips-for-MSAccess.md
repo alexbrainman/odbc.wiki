@@ -21,6 +21,6 @@ On some system I had this error, randomly: `SQLDriverConnect:` without any detai
 The workaround was to prevent db connection pooling
 `db.SetMaxIdleConns(0)`
 
-https://github.com/alexbrainman/odbc/issues/123 
+https://github.com/alexbrainman/odbc/issues/125 
 
 _please correct my bad english writing_
