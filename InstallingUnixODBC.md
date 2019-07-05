@@ -8,7 +8,7 @@ If you want to use odbc with unixODBC make sure you are running unixODBC 2.3.1!
 
 **Debian/Ubuntu** --- While you'd think you should be able to just `apt-get install unixodbc` on Debian, this is not true. Even though unixODBC 2.3.1 was released nearly two years ago, Debian has not updated their version of unixODBC yet, not even in sid. This means you'll have to install from source in Debian. While this might sound daunting, it is actually quite simple. The process should be practically identical on Ubuntu but hasn't been tested on Ubuntu yet.
 
-**Fedora** --- On Fedora, you should be able to just `yum install unixodbc unixodbc-devel` but I haven't tested this yet. Make sure you get unixODBC 2.3.1 or higher. If not, install from source (see below).
+**Fedora** --- On Fedora, you should be able to just `yum install unixODBC unixODBC-devel` but I haven't tested this yet. Make sure you get unixODBC 2.3.1 or higher. If not, install from source (see below).
 
 **Other distributions** --- Check whether your distro supplies you with version 2.3.1. Anything lower than that and you should probably consider...
 
