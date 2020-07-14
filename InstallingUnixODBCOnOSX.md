@@ -22,7 +22,7 @@ _as of the time of this writing, Oct-13, MacPorts is using 2.3.1_
 * Install dependencies with homebrew:
 
 ```bash
-brew install unixodbc freetds --with-unixodbc
+brew install unixodbc freetds
 ```
 
 *TODO: Confirm if this line installs everything required*
